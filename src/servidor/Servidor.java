@@ -64,11 +64,20 @@ public class Servidor {
 
                 Cuestionario p = preguntas.get(state.indice);
 
+                //Guardar datos
+                GuardadorResultados.guardar(
+                        request.getAddress().getHostAddress(),
+                        request.getPort(),
+                        p.getPregunta(),
+                        p.getTextoOpcion(p.getCorrecta()),
+                        p.getTextoOpcion(seleccion)
+                );
+
                 if (seleccion == p.getCorrecta()) {
                     state.puntaje += p.getPuntosCorrecto();
                     respuesta = "CORRECTO";
                 } else {
-                    state.puntaje += p.getPuntosIncorrecto();
+                    state.puntaje = Math.max(0, state.puntaje + p.getPuntosIncorrecto());
                     respuesta = "INCORRECTO";
                 }
 

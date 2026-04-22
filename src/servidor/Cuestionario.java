@@ -28,4 +28,14 @@ public class Cuestionario {
 
     public int getPuntosCorrecto() { return puntosCorrecto; }
     public int getPuntosIncorrecto() { return puntosIncorrecto; }
+
+    public String getTextoOpcion(char op) {
+        switch (op) {
+            case 'A': return a;
+            case 'B': return b;
+            case 'C': return c;
+            case 'D': return d;
+            default: return "";
+        }
+    }
 }

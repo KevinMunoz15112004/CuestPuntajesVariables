@@ -1,0 +1,70 @@
+=================================
+Fecha: 2026-04-21T22:34:06.796425
+Cliente: 127.0.0.1:53082
+Pregunta: ¿Qué es la ingeniería de software?
+Correcta: Conjunto de actividades para desarrollar software de forma sistemática
+Usuario: Conjunto de actividades para desarrollar software de forma sistemática
+=================================
+=================================
+Fecha: 2026-04-21T22:34:10.019319500
+Cliente: 127.0.0.1:53082
+Pregunta: ¿Qué es UML?
+Correcta: Lenguaje de modelado
+Usuario: Lenguaje de programación
+=================================
+=================================
+Fecha: 2026-04-21T22:34:12.297380100
+Cliente: 127.0.0.1:53082
+Pregunta: ¿Qué representa el patrón MVC?
+Correcta: Modelo-Vista-Controlador
+Usuario: Modelo-Vista-Controlador
+=================================
+=================================
+Fecha: 2026-04-21T22:34:13.769188400
+Cliente: 127.0.0.1:53082
+Pregunta: ¿Qué es un sprint en Scrum?
+Correcta: Un periodo fijo de trabajo para entregar incrementos
+Usuario: Un periodo fijo de trabajo para entregar incrementos
+=================================
+=================================
+Fecha: 2026-04-21T22:34:14.947275400
+Cliente: 127.0.0.1:53082
+Pregunta: ¿Cuál es la finalidad del testing de software?
+Correcta: Verificar y validar que el software cumple requisitos
+Usuario: Verificar y validar que el software cumple requisitos
+=================================
+=================================
+Fecha: 2026-04-21T22:34:16.429359300
+Cliente: 127.0.0.1:53082
+Pregunta: ¿Qué es refactorizar?
+Correcta: Cambiar diseño del código sin alterar su comportamiento
+Usuario: Cambiar diseño del código sin alterar su comportamiento
+=================================
+=================================
+Fecha: 2026-04-21T22:34:17.649183700
+Cliente: 127.0.0.1:53082
+Pregunta: ¿Qué es una prueba unitaria?
+Correcta: Prueba que verifica una pequeña parte del código aislada
+Usuario: Prueba que verifica una pequeña parte del código aislada
+=================================
+=================================
+Fecha: 2026-04-21T22:34:19.734600200
+Cliente: 127.0.0.1:53082
+Pregunta: ¿Qué es un repositorio Git?
+Correcta: Lugar donde se almacena código y su historial
+Usuario: Lugar donde se almacena código y su historial
+=================================
+=================================
+Fecha: 2026-04-21T22:34:21.568734800
+Cliente: 127.0.0.1:53082
+Pregunta: ¿Qué significa 'continuous integration'?
+Correcta: Integrar cambios frecuentemente y automatizar builds
+Usuario: Integrar cambios frecuentemente y automatizar builds
+=================================
+=================================
+Fecha: 2026-04-21T22:34:23.322575100
+Cliente: 127.0.0.1:53082
+Pregunta: ¿Qué documento describe los requisitos de un sistema?
+Correcta: Especificación de requisitos
+Usuario: Especificación de requisitos
+=================================
